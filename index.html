@@ -14,7 +14,7 @@
 body{margin:0;background:#111;color:#fff;font-family:Poppins,system-ui,sans-serif;min-height:100vh}
 a:focus-visible,button:focus-visible{outline:3px solid #fff;outline-offset:3px}
 a,button{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
-#stack{max-width:480px;margin:0 auto;padding-bottom:calc(72px + env(safe-area-inset-bottom,0px))}
+#stack{max-width:480px;margin:0 auto;padding-bottom:24px}
 .layer{position:relative;margin-top:calc(var(--rad) * -1);border-radius:0 0 var(--rad) var(--rad);overflow:hidden;padding:calc(var(--rad) + 22px) 20px 34px}
 .layer.hero{margin-top:0;height:min(112vw,540px);padding:0;display:grid;place-items:center;background-size:cover;background-position:center 30%;padding-top:env(safe-area-inset-top,0px)}
 .hero,.hero *{pointer-events:none}
@@ -41,13 +41,13 @@ a,button{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 .ig{padding:0}
 .ig:not(.open) .extra{display:none}
 .layer:not(.open) .pill,.layer:not(.open) .go{display:none}
-.gw{max-height:calc(var(--rad) + min(66.7vw,320px));overflow:hidden;transition:max-height var(--t) ease}
+.gw{max-height:calc(var(--rad) + 116px);overflow:hidden;transition:max-height var(--t) ease}
 .open .gw{max-height:calc(var(--rad) + min(133.4vw,640px))}
 .grid{display:grid;grid-template-columns:repeat(3,1fr)}
 .grid a{display:block;aspect-ratio:1;overflow:hidden}
 .grid img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .3s}
 .grid a:hover img{transform:scale(1.03)}
-.ig .btn{position:absolute;bottom:calc(min(33.333vw,160px) - 30px);left:12%;right:12%;width:auto}
+.ig .btn{position:absolute;bottom:34px;left:12%;right:12%;width:auto}
 .icard{position:absolute;z-index:2;top:calc(var(--rad) + 78px);left:5.5%;right:5.5%;background:#fff;border-radius:40px;padding:24px 18px 22px;display:flex;flex-direction:column;align-items:center;gap:16px;color:#555;box-shadow:0 14px 40px rgba(0,0,0,.25);opacity:0;visibility:hidden;transform:translateY(-14px) scale(.97);transition:opacity .3s,transform var(--t),visibility 0s var(--t)}
 .open .icard{opacity:1;visibility:visible;transform:none;transition:opacity .4s .12s,transform var(--t) .08s,visibility 0s}
 .icard .who{display:flex;align-items:center;gap:16px}
@@ -58,10 +58,12 @@ a,button{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 .icard .go{display:flex;align-items:center;justify-content:center;height:46px;padding:0 24px;border-radius:16px;background:#d9d9d9;color:#666;font-weight:600;font-size:1rem;text-decoration:none;transition:background .2s}
 .icard .go:hover{background:#cdcdcd}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.rodape{max-width:480px;margin:0 auto;padding:14px 20px calc(28px + env(safe-area-inset-bottom,0px));text-align:center;color:#8a8a8a;font-size:.8rem;line-height:1.5}
 </style>
 </head>
 <body>
 <div id="stack"></div>
+<footer class="rodape">© 2026 NN Design — Todos os direitos reservados.</footer>
 
 <script>
 /* ============================================================
